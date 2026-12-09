@@ -88,8 +88,8 @@ HTML_PRELUDE = f"""<html>
 <head>
 <meta charset="utf-8">
 <style>{CSS.strip()}</style>
-<link href="https://cdn.datatables.net/v/dt/jq-3.7.0/dt-2.3.3/cc-1.0.7/datatables.min.css" rel="stylesheet" integrity="sha384-irWStpildAd5P04Z1UAYGgYW54WanodOP8m5M7rvGNlztlz5/mD1E5Qq7Rww3mol" crossorigin="anonymous">
-<script src="https://cdn.datatables.net/v/dt/jq-3.7.0/dt-2.3.3/cc-1.0.7/datatables.min.js" integrity="sha384-k0qOqleC3UpZBpt4N0rSCMnK6IG8eznW2RLUB73y4zcvyDKjouzOr7HXENiS5aK+" crossorigin="anonymous"></script>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.7/cc-2.1.3/datatables.min.css" rel="stylesheet" integrity="sha384-2ScPoBc7O1afyOoIFJp1CP8GeVVs4TkuOQjfVwzbitX+Hyb75JGpjhP/AUhmGopO" crossorigin="anonymous">
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.7/cc-2.1.3/datatables.min.js" integrity="sha384-dN7HLH4EZmZoY8XJqayODlBoEdwM+OZPwcHy9fNGuR5K9qBQwjGiBk/wQRW6qPoM" crossorigin="anonymous"></script>
 <body>"""  # noqa: E501
 HTML_POSTLUDE = f"""<script>{JS.strip()}</script></body></html>"""
 
